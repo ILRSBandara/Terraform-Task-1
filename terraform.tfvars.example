@@ -1,0 +1,12 @@
+# Copy this file to terraform.tfvars and fill in YOUR existing VPC/Subnet IDs
+# Find these in AWS Console -> VPC -> Your VPCs / Subnets
+# or via CLI: aws ec2 describe-vpcs / aws ec2 describe-subnets
+
+aws_region = "us-east-1"
+vpc_id     = "vpc-0aa27f11b23aafef3"
+subnet_id  = "subnet-0f682cd855b4d1dab"
+
+instance_count = 2
+instance_type  = "t2.micro"
+project_name   = "terraform-task"
+key_name       = "terraform-task-key"
